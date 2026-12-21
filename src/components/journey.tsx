@@ -54,11 +54,36 @@ export default function Journey(){
                     {/*Education card*/}
                     <div className="rounded-3xl border border-white/10 bg-white/[0.04] p-8 transition hover:border-blue-500/40">
                         <div className="mb-8 flex items-center justify-between">
-                            
+                            <p className="text-sm text-blue-400">
+                                02 / EDUCATION
+                            </p>
+                            <span className="rounded-xl bg-blue-500/10 p-3">
+                                <span className="text-xl">🎓</span>
+                            </span>
                         </div>
+                        <h3 className="text-2xl font-semibold text-white">
+                            Diploma in IT
+                        </h3>
+                        <p className="mt-2 text-blue-300">
+                            Esoft Metro Campus
+                        </p>
+                        <p className="mt-5 leading-7 text-gray-400">
+                            Developing foundational knowledge in information 
+                            technology, programming, databases and software development.
+                        </p>
+                        <div className="mt-6 flex flex-wrap gap-2">
+                            {["Programming","Database","Web ddevelopment","IT","Fundamentals"].map((skill) => (
+                                <span
+                                    key = {skill}
+                                    className="rounded-full border border-white/10 px-3 py-1 text-xs text-gray-300">
+                                        {skill}
+                                    </span>
+                            ))}
+                        </div>
+
                     </div>
                 </div>
             </div>
         </section>
-    )
+    );
 }

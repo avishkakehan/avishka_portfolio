@@ -7,14 +7,14 @@ const projects = [
         technologies:["Next.js","TypeScript","Supabase","Tailwind CSS"],
     },
     {
-        number:"01",
+        number:"02",
         title:"IT Knowledge Base",
         category:"Knowledge Management",
         description:"A knowledge Management platform designed to organize Daily it issues.",
         technologies:["Next.js","TypeScript","Supabase","Tailwind CSS"],
     },
     {
-        number:"01",
+        number:"03",
         title:"IT Knowledge Base",
         category:"Knowledge Management",
         description:"A knowledge Management platform designed to organize Daily it issues.",
